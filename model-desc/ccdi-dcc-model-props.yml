@@ -1073,6 +1073,7 @@ PropDefinitions:
         Code: '14596139'
         Value: Cell Line Source Name
         Version: "1.00"
+        useNullCDE: "Yes"
     Type: string
     Req: true
     Private: false
